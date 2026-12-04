@@ -7,7 +7,7 @@ $packageArgs = @{
 
   softwareName  = 'Hytale Launcher'
 
-  checksum64    = 'A0B76479E920F0C209D282E41B0881EBA69ECCE599FFEB2F5487E50C17DF4F97'
+  checksum64    = 'E5F98C286323A0D19AA2384701D59497D369FDD2BD025D56C6EBA28B71B94E16'
   checksumType  = 'sha256'
 
   silentArgs    = '/S'
