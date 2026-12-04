@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>appsandbox</id>
+    <version>0.1.14</version>
+    <title>App Sandbox</title>
+    <authors>James Stringer</authors>
+    <owners>Smart123s</owners>
+    <projectUrl>https://github.com/jamesstringer90/appsandbox</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/Smart123s/chocolatey-packages@9b820b3753043fd05992278e836d393bdf6ec938/icons/appsandbox.png</iconUrl>
+    <copyright>Copyright (c) 2026 James Stringer</copyright>
+    <licenseUrl>https://github.com/jamesstringer90/appsandbox/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/jamesstringer90/appsandbox</projectSourceUrl>
+    <docsUrl>https://github.com/jamesstringer90/appsandbox/blob/main/README.md</docsUrl>
+    <bugTrackerUrl>https://github.com/jamesstringer90/appsandbox/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/Smart123s/chocolatey-packages/tree/master/appsandbox</packageSourceUrl>
+    <releaseNotes>https://github.com/jamesstringer90/appsandbox/releases</releaseNotes>
+    <tags>appsandbox vm virtual-machine sandbox hcs gpu-pv windows ubuntu portable</tags>
+    <summary>Easily create full virtual machines that are sandboxed for development or computer use models.</summary>
+    <description><![CDATA[App Sandbox creates and runs full desktop virtual machines (Windows 11 and Ubuntu) on Windows 11 using the Windows Host Compute System (HCS) and Host Compute Network (HCN) APIs, with GPU paravirtualization (GPU-PV), snapshots, clipboard/audio/input integration, and a local API, MCP server, and Python SDK.
+
+This self-contained package embeds the Windows x64 application files directly and creates Start Menu and Desktop shortcuts as well as an `AppSandbox` command shim. No additional download is required during installation.
+
+### Requirements
+
+- Windows 11 (x64) with the **Virtual Machine Platform** Windows feature enabled (works on Windows 11 Home or Pro without Hyper-V).
+
+### Package parameters
+
+- `/NoDesktopShortcut` - Do not create a desktop shortcut.
+- `/NoStartMenuShortcut` - Do not create a Start Menu shortcut.
+
+Example: `choco install appsandbox --params="'/NoDesktopShortcut /NoStartMenuShortcut'"`
+
+### Package updates
+
+New versions of this package are published automatically via the `update.ps1` script (viewable in the package source on GitHub).]]></description>
+  </metadata>
+  <files>
+    <file src="tools/**" target="tools" />
+  </files>
+</package>
