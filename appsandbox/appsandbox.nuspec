@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>appsandbox</id>
-    <version>0.1.14</version>
+    <version>0.1.15</version>
     <title>App Sandbox</title>
     <authors>James Stringer</authors>
     <owners>Smart123s</owners>
