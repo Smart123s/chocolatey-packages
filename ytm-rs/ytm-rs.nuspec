@@ -36,7 +36,7 @@ This application is provided "AS IS", and you use it at your own risk. In no eve
 
 New versions of this package are published automatically via the `update.ps1` script (viewable in the package source on GitHub).</description>
     <dependencies>
-      <dependency id="ytm-rs.install" version="0.4.1" />
+      <dependency id="ytm-rs.install" version="[0.4.1]" />
     </dependencies>
   </metadata>
   <files>
