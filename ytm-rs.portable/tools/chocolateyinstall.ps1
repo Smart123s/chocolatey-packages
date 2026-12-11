@@ -4,8 +4,8 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64bit       = 'https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.1/ytm-rs-portable-0.4.1.zip'
-  checksum64     = 'd9037360a31173259c5f64288aeef622b579d9f9fa2dc930a5b1ecdb55d830b2'
+  url64bit       = 'https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-portable-0.4.2.zip'
+  checksum64     = '8eca0f4ac69e5043d0b4a45bdd4d66855c3c130afea1d5b8e694d2e0c6d61760'
   checksumType64 = 'sha256'
   UnzipLocation  = $toolsDir
 }

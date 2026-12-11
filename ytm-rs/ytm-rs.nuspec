@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>ytm-rs</id>
-    <version>0.4.1</version>
+    <version>0.4.2</version>
     <title>ytm-rs</title>
     <authors>grapedjuice</authors>
     <owners>Smart123s</owners>
@@ -15,7 +15,7 @@
     <bugTrackerUrl>https://github.com/grapedjuice/ytm-rs/issues</bugTrackerUrl>
     <packageSourceUrl>https://github.com/Smart123s/chocolatey-packages/tree/master/ytm-rs</packageSourceUrl>
     <tags>youtube music ytm-rs rust audio player</tags>
-    <releaseNotes>https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.1</releaseNotes>
+    <releaseNotes>https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.2</releaseNotes>
     <summary>Fast, native YouTube Music desktop app built in Rust</summary>
     <description>Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 #### Disclaimer
@@ -36,7 +36,7 @@ This application is provided "AS IS", and you use it at your own risk. In no eve
 
 New versions of this package are published automatically via the `update.ps1` script (viewable in the package source on GitHub).</description>
     <dependencies>
-      <dependency id="ytm-rs.install" version="[0.4.1]" />
+      <dependency id="ytm-rs.install" version="[0.4.2]" />
     </dependencies>
   </metadata>
   <files>
