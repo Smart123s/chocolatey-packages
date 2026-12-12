@@ -3,11 +3,11 @@
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   fileType      = 'EXE'
-  url64         = 'https://launcher-files.modrinth.com/versions/0.24.1/windows/Modrinth%20App_0.24.1_x64-setup.exe'
+  url64         = 'https://launcher-files.modrinth.com/versions/0.24.2/windows/Modrinth%20App_0.24.2_x64-setup.exe'
 
   softwareName  = 'Modrinth App'
 
-  checksum64    = 'b3eb5591c6d5147c01bc02b16955b996b0bc75136a1012e188671099b546b65a'
+  checksum64    = 'af0ac0c8c6f74923e60d0f16a1ffb61e125c4dd8aa9fd2e557349b6e0c0e5f1b'
   checksumType  = 'sha256'
 
   silentArgs    = '/S'
