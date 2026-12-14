@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>geekbench7</id>
-    <version>7.1.0</version>
+    <version>7.1.1</version>
     <title>Geekbench 7</title>
     <authors>Primate Labs Inc.</authors>
     <owners>Smart123s</owners>

@@ -3,11 +3,11 @@
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   fileType      = 'EXE'
-  url64         = 'https://cdn.geekbench.com/Geekbench-7.1.0-WindowsSetup.exe'
+  url64         = 'https://cdn.geekbench.com/Geekbench-7.1.1-WindowsSetup.exe'
 
   softwareName  = 'Geekbench 7'
 
-  checksum64    = '0a388e786de3978d57e28561fee4e1703c312853faaf79dcc8690cc225885669'
+  checksum64    = '3575adf607fd3095077ee61e86581159cf8772ac7503ee76a88088b4ef29ef84'
   checksumType  = 'sha256'
 
   silentArgs    = '/S'
