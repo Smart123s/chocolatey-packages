@@ -3,8 +3,8 @@ Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
 AppSandbox (Windows x64):
-Download: https://github.com/jamesstringer90/appsandbox/releases/download/v0.1.16/AppSandbox-0.1.16-win-x64.zip
-sha256: 339396D4ED55F2CE9C8F704F365D4BB9CE404A3583A666D40FBA4164C6E6CF55
+Download: https://github.com/jamesstringer90/appsandbox/releases/download/v0.1.17/AppSandbox-0.1.17-win-x64.zip
+sha256: FBF4E1487B7B2820C06353B744F2DE85ACEA2D0850C422EE63466327F6628EBE
 
 Use Get-FileHash -Algorithm SHA256 to verify the embedded appsandbox.zip archive.
 The archive is embedded in the Chocolatey package; installation extracts it locally without downloading.
