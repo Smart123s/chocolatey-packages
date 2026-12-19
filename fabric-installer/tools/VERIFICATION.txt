@@ -3,5 +3,5 @@ Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
 fabric-installer.exe:
-Download: https://maven.fabricmc.net/net/fabricmc/fabric-installer/2.0.0/fabric-installer-2.0.0.exe
-sha256: 247E42E85B625391DB6C1E790C9FFE309632B00C69A0067072751F28B1BAD30F
+Download: https://maven.fabricmc.net/net/fabricmc/fabric-installer/2.0.1/fabric-installer-2.0.1.exe
+sha256: EFA27618F3A457B29E2304E0C791FC8B462ADFCBF6F93D197450EA61E9554C9D
