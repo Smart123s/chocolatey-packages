@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>composer-bridge</id>
+    <version>1.11.0</version>
+    <title>Composer Bridge</title>
+    <authors>Boidushya</authors>
+    <owners>Smart123s</owners>
+    <projectUrl>https://github.com/better-lyrics/composer-bridge</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/better-lyrics/composer-bridge@5cfe8226854dfa82f6d702d1e4b440097a35ae35/build/appicon/icon-256.png</iconUrl>
+    <copyright>Copyright (c) Boidushya</copyright>
+    <licenseUrl>https://github.com/better-lyrics/composer-bridge/blob/master/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/better-lyrics/composer-bridge</projectSourceUrl>
+    <docsUrl>https://github.com/better-lyrics/composer-bridge/blob/master/README.md</docsUrl>
+    <bugTrackerUrl>https://github.com/better-lyrics/composer-bridge/issues</bugTrackerUrl>
+    <packageSourceUrl>https://github.com/Smart123s/chocolatey-packages/tree/master/composer-bridge</packageSourceUrl>
+    <releaseNotes>https://github.com/better-lyrics/composer-bridge/releases</releaseNotes>
+    <tags>composer-bridge better-lyrics composer youtube audio yt-dlp mcp lyrics portable</tags>
+    <summary>A small companion app for Composer that fetches YouTube audio through your own machine.</summary>
+    <description><![CDATA[Composer Bridge is a lightweight companion desktop application for [Composer](https://composer.boidu.dev) (by Better Lyrics) that fetches YouTube audio locally via `yt-dlp` behind a local HTTP server, avoiding cloud IP rate-limiting and blocks.
+
+It includes Library, Activity, and Settings views, auto-refreshes `yt-dlp` in the background, and exposes a local [MCP](https://modelcontextprotocol.io) endpoint (`http://localhost:7777/mcp`) so AI agents can assist with transcribing, transliterating, translating, and syncing lyrics in Composer.
+
+This self-contained package embeds the Windows x64 executable directly and creates Start Menu and Desktop shortcuts as well as a `composer-bridge` GUI command shim. No additional download is required during installation.
+
+### Requirements
+
+- 64-bit Windows (x64) with Microsoft Edge WebView2 Runtime (pre-installed on Windows 11).
+
+### Package parameters
+
+- `/NoDesktopShortcut` - Do not create a desktop shortcut.
+- `/NoStartMenuShortcut` - Do not create a Start Menu shortcut.
+
+Example: `choco install composer-bridge --params="'/NoDesktopShortcut /NoStartMenuShortcut'"`
+
+### Package updates
+
+New versions of this package are published automatically via the `update.ps1` script (viewable in the package source on GitHub).]]></description>
+  </metadata>
+  <files>
+    <file src="tools/**" target="tools" />
+  </files>
+</package>

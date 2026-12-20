@@ -1,0 +1,10 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators and community
+in verifying that this package's contents are trustworthy.
+
+Composer Bridge (Windows x64):
+Download: https://github.com/better-lyrics/composer-bridge/releases/download/v1.11.0/composer-bridge-1.11.0-windows-amd64.exe
+sha256: DB16C8C9959D0137D702BD97A6BFA520627BA51B89016B60FB7F2952CB4704FB
+
+Use Get-FileHash -Algorithm SHA256 to verify the embedded composer-bridge.exe executable.
+The executable is embedded in the Chocolatey package; installation uses it locally without downloading.
