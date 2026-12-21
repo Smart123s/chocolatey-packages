@@ -7,7 +7,7 @@ function global:au_SearchReplace {
             "(?m)^(\s*url64bit\s*=\s*)('.*')"   = "`$1'$($Latest.URL64)'"
             "(?m)^(\s*checksum64\s*=\s*)('.*')" = "`$1'$($Latest.Checksum64)'"
         }
-        "ytm-rs.portable.nuspec" = @{
+        "aeri.portable.nuspec" = @{
             "(?i)(<releaseNotes>)(.*)(</releaseNotes>)" = "`$1https://github.com/grapedjuice/ytm-rs/releases/tag/v$($Latest.Version)`$3"
         }
     }
@@ -20,7 +20,7 @@ function global:au_BeforeUpdate {
 function global:au_GetLatest {
     $download_page = Get-GitHubLatestReleaseLinks -User "grapedjuice" -Repository "ytm-rs"
 
-    $url64 = $download_page.links | ? href -match 'ytm-rs-portable-[\d.]+\.zip$' | % href | select -First 1
+    $url64 = $download_page.links | ? href -match 'aeri-portable-[\d.]+\.zip$' | % href | select -First 1
     $version = ($url64 -split '/' | select -Last 1 -Skip 1).Replace('v', '')
 
     @{

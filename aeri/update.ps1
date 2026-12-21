@@ -1,4 +1,4 @@
-. $PSScriptRoot\..\ytm-rs.install\update.ps1
+. $PSScriptRoot\..\aeri.install\update.ps1
 
 function global:au_SearchReplace {
     @{
