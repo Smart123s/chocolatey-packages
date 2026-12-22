@@ -3,11 +3,11 @@ Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
 ipatool.exe (Windows x64):
-Download: https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-windows-amd64.tar.gz
-Archive sha256: 20F7FDCB7A819EBFC16CE316ED5A92173A1DA37DBAF6DB561DADAD1AA37B4DB7
-Extract: bin/ipatool-2.8.2-windows-amd64.exe
+Download: https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-amd64.tar.gz
+Archive sha256: 1F702D7AE7C38466406527E2FA242C67D8DCBC643FF4C3E4103D783C92FAA46B
+Extract: bin/ipatool-2.8.3-windows-amd64.exe
 Rename the extracted executable to ipatool.exe. The binary is otherwise unmodified.
-Binary sha256: D7C10A96197AB18BCF3CCBDEBFA7621899A076D9DE7AAAB7A627EF4575FF639C
+Binary sha256: A6D41D1B53748AF71BB31743D2C70FF06CDBF582A99EF2131FA8E5958162A864
 
 The publisher's checksum is available at the download URL with .sha256sum appended.
 Use Get-FileHash -Algorithm SHA256 to verify the archive and the extracted executable.
