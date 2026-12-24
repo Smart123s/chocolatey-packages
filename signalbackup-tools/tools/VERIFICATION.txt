@@ -3,5 +3,5 @@ Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
 signalbackup-tools.exe:
-Download: https://github.com/bepaald/signalbackup-tools/releases/download/20261102-1/signalbackup-tools_win.exe
-sha256: 7FCE53488D871F72AB8D3DF81F9AA225BFB225AF7572BEF3CD40852C744B85DB
+Download: https://github.com/bepaald/signalbackup-tools/releases/download/20261224/signalbackup-tools_win.exe
+sha256: 4F8EA84EB203D5976326AF75BCD3179F92A7DE490CE80A60C97D62269B7A30F6
