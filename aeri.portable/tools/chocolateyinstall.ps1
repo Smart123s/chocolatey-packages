@@ -4,8 +4,8 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
-  url64bit       = 'https://github.com/grapedjuice/ytm-rs/releases/download/v0.5.0/aeri-portable-0.5.0.zip'
-  checksum64     = '9ac63227bf825c00cb94b533728b886d46fc8c1b92b03f6175f8f7836b54b920'
+  url64bit       = 'https://github.com/grapedjuice/aeri/releases/download/v0.5.1/aeri-portable-0.5.1.zip'
+  checksum64     = '9aa54cd03bb0f10e485f968a8d9fca76cffbf9e05e09015818c5bbad04a2de20'
   checksumType64 = 'sha256'
   UnzipLocation  = $toolsDir
 }

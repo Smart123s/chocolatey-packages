@@ -4,8 +4,8 @@ $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'EXE'
 
-  url64bit       = 'https://github.com/grapedjuice/ytm-rs/releases/download/v0.5.0/aeri-setup-0.5.0.exe'
-  checksum64     = '582bad3f3d26e48c3a4358b416873d5e4de4cdbbb02411455b84c8902457009d'
+  url64bit       = 'https://github.com/grapedjuice/aeri/releases/download/v0.5.1/aeri-setup-0.5.1.exe'
+  checksum64     = '29b9b3afecc8ec797271e02cf49c84da79cf8a7d697dafd6d112218fce186d74'
   checksumType64 = 'sha256'
 
   softwareName   = 'Aeri *'
